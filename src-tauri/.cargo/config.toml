@@ -1,0 +1,17 @@
+# Use sccache for faster rebuilds (install with: cargo install sccache)
+# Enable incremental compilation for faster dev builds
+[build]
+rustc-wrapper = "sccache"
+incremental = true
+
+# Use lld linker for faster linking on Windows
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld.exe"
+
+# Android ARM64 only (skip other architectures for faster builds)
+[target.aarch64-linux-android]
+linker = "rust-lld.exe"
+
+# iOS
+[target.aarch64-apple-ios]
+linker = "rust-lld.exe"
