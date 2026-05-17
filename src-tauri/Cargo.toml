@@ -23,3 +23,22 @@ tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
+# Development profile optimizations
+[profile.dev]
+incremental = true
+opt-level = 0
+debug = "limited"
+
+# Speed up dependency compilation in dev
+[profile.dev.package."*"]
+opt-level = 1
+debug = 0
+
+# Release profile - balanced speed vs size
+[profile.release]
+opt-level = "s"
+codegen-units = 16
+lto = "thin"
+panic = "abort"
+strip = true
+

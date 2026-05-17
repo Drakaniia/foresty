@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/mobile-schema.json",
+  "identifier": "mobile",
+  "description": "Capability for mobile platforms",
+  "platforms": ["android", "iOS"],
+  "permissions": [
+    "core:default",
+    "opener:default"
+  ]
+}
