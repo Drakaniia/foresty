@@ -1,42 +1,43 @@
-# Tauri + SvelteKit
+# Foresty
 
-This template should help get you started developing with Tauri and SvelteKit in Vite.
+Foresty is an engaging, mission-driven mobile app that turns gameplay into real-world environmental action. With a focus on reforestation, Foresty empowers users to combat climate change simply by playing games — earning points that translate into real trees planted globally. It’s an innovative fusion of fun, education, and impact, designed for a generation that wants their digital time to mean something.
+
 
 ## Getting Started
 
 ### Install Dependencies
 ```bash
-npm install
+bun install
 ```
 
 ### Development
 ```bash
-npm run dev
+bun run dev
 ```
 
 ### Build
 ```bash
-npm run build
+bun run build
 ```
 
 ### Preview
 ```bash
-npm run preview
+bun run preview
 ```
 
 ### Tauri Commands
 ```bash
 # Start Tauri in development mode (Desktop)
-npm run tauri dev
+bun tauri dev
 
 # Build Tauri application
-npm run tauri build
+bun tauri build
 
 # Android Development (with Android Studio)
-npm run tauri android dev
+bun tauri android dev
 
 # Android Development (wireless - see setup below)
-$env:TAURI_DEV_HOST="<your-ip>"; npm run tauri android dev
+$env:TAURI_DEV_HOST="<your-ip>"; bun tauri android dev
 ```
 
 ## Android USB Development Setup
@@ -44,7 +45,7 @@ $env:TAURI_DEV_HOST="<your-ip>"; npm run tauri android dev
 ### USB Debugging (Traditional Method)
 ```bash
 # Connect device via USB and enable USB debugging
-npm run tauri android dev
+bun tauri android dev
 ```
 
 **Pros:**
@@ -131,7 +132,7 @@ $env:TAURI_DEV_HOST="<your-computer-ip>"
 ```
 3. Run the development server:
 ```bash
-npm run tauri android dev
+bun tauri android dev
 ```
 
 ### Common ADB Commands
