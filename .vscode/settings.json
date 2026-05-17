@@ -1,3 +1,6 @@
 {
-  "svelte.enable-ts-plugin": true
+  "svelte.enable-ts-plugin": true,
+  "rust-analyzer.cargo.targetDir": true,
+  "rust-analyzer.checkOnSave.command": "check",
+  "rust-analyzer.check.workspace": true
 }
