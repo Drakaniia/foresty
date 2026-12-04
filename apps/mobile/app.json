@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Foresty",
+    "slug": "foresty",
+    "scheme": "foresty",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ph.foresty.app"
+    },
+    "android": {
+      "package": "ph.foresty.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E8F7E6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-notifications"
+    ]
+  }
+}
